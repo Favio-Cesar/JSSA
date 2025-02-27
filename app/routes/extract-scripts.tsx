@@ -1,11 +1,13 @@
 import { redirect } from "@remix-run/node";
-import { useLoaderData } from "@remix-run/react";
+import { MetaFunction, useLoaderData } from "@remix-run/react";
 import { chromium } from "playwright";
 import Body from "~/components/body";
 import Header from "~/components/header";
 import { processScripts } from "~/scripts/proccess";
 import { commitSession, getSession } from "~/scripts/sessions";
-
+export const meta: MetaFunction = () => {
+  return [{ title: "JSSA" }, { name: "description", content: "Welcome !" }];
+};
 export async function action({ request }: { request: Request }) {
   const formData = new URLSearchParams(await request.text());
   const url = formData.get("url");
@@ -26,7 +28,7 @@ export async function loader({ request }: { request: Request }) {
   const url = session.get("url");
 
   if (url == null) {
-    return { scriptUrls: ["no hay url"] };
+    return { scriptUrls: [] };
   }
 
   try {

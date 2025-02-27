@@ -16,6 +16,12 @@ It is not designed for any malicious activity or unauthorized access to websites
 
 It only reads publicly accessible information from webpages and does not perform any action that could negatively impact the website being analyzed.
 
+## Set up
+
+You will need to run Ollama and have preinstalled "codellama:13b" before runnning this web app.
+
+If you want to change the model, you just have to change the name on app/scripts/api.analyze-script.ts
+
 ## Styling
 
 - Uses Tailwind

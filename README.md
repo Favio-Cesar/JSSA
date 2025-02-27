@@ -1,6 +1,24 @@
-# Welcome to Remix!
+# Javascript Script Analyzer V.0.1
 
-- 📖 [Remix docs](https://remix.run/docs)
+JavaScript Script Analyzer is a web application designed to analyze and extract the scripts used by a webpage.
+
+It scans the source code of a given URL to identify external JavaScript libraries, frameworks, and tools integrated into the page.
+
+This tool helps developers, security analysts, and web enthusiasts quickly understand the dependencies of a website and track the technologies it relies on.
+
+- Made with Remix : 📖 [Remix docs](https://remix.run/docs)
+
+## Important Disclaimer:
+
+This tool is intended solely for research and educational purposes.
+
+It is not designed for any malicious activity or unauthorized access to websites.
+
+It only reads publicly accessible information from webpages and does not perform any action that could negatively impact the website being analyzed.
+
+## Styling
+
+- Uses Tailwind
 
 ## Development
 
@@ -25,16 +43,3 @@ npm start
 ```
 
 Now you'll need to pick a host to deploy it to.
-
-### DIY
-
-If you're familiar with deploying Node applications, the built-in Remix app server is production-ready.
-
-Make sure to deploy the output of `npm run build`
-
-- `build/server`
-- `build/client`
-
-## Styling
-
-This template comes with [Tailwind CSS](https://tailwindcss.com/) already configured for a simple default starting experience. You can use whatever css framework you prefer. See the [Vite docs on css](https://vitejs.dev/guide/features.html#css) for more information.
